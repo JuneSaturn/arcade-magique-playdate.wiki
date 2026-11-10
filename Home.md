@@ -1,7 +1,7 @@
 # Magic Arcade: Monochrome Lua Edition
 
 > **Genres:** Action, Casual, Puzzle, and more  
-> **Platform:** Playdate  
+> **Platform:** 🎮 Playdate  
 > **Tech stack:** Playdate SDK, Lua  
 > **Languages:** English, French, Japanese, Korean
 
